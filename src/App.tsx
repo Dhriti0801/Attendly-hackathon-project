@@ -61,7 +61,7 @@ const RoleGuard: React.FC<{ allowedRole: UserRole; children: React.ReactNode }> 
 export default function App() {
   return (
     <AttendlyProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/Attendly-hackathon-project">
         <Routes>
           <Route path="/" element={<Landing />} />
           <Route path="/login" element={<Login />} />
