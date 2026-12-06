@@ -1,0 +1,6 @@
+{
+  "name": "Attendly",
+  "description": "Offline-first smart classroom attendance system with teacher-controlled rotating QR codes, verbal classroom OTP verification, ECDSA signatures, and idempotent synchronization.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
