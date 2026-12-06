@@ -25,7 +25,7 @@ export async function loginWithCredentials(params: {
   role: UserRole;
   demoQuickLogin?: boolean;
 }): Promise<{ user: UserProfile; token: string }> {
-  const res = await fetch('/api/auth/login', {
+  const data = await res.json();
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(params),
